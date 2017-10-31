@@ -1,4 +1,4 @@
-# The Very First Consideration Is Individual vs Group Plans
+# Triton Group Benefits & HR Solutions
 
 The key object of the group plan would be to spread several of the risks among as much people as is possible to be able to minimize the payments for all. In the large group, you will always find gonna be those that have catastrophic sicknesses or injuries that wind up costing a fortune in medical bills. But, nearly all people end up not ever being sick, or simply an occasional smaller problem therefore they turn out purchasing portion of the costs of the those that have the huge medical bills.
 

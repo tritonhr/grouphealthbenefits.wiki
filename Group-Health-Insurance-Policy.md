@@ -1,1 +1,6 @@
-<a href="https://github.com/tritonhr/grouphealthbenefits/wiki">group health insurance policy</a>
+Whenever you sign up for a person policy, the insurance company will get the chance to scrutinize your wellbeing in each and every way possible so that you can rate you accordingly. Since you’ll be the only one on your own policy, you’ll be paying monthly rates based on the insurance company’s best option regarding how healthy you are, plus their profit as well. Inside a group situation, the audience rates are often decided depending on an extensive spectrum of individuals inside the same area and also about the same general age. This is how the chance is spread. The greater people the group, the better broadly and evenly the chance is spread.
+
+![](http://mediad.publicbroadcasting.net/p/wrvo/files/201211/insurance.jpg)
+
+
+In general, older workers start to have medical problems because they age and younger employees go years with no. However, if there isn’t any turnover of new employees in the business, the overall average age continue to enhance and the risk of multiple operations, illnesses, as well as other high-cost problems can position the average in danger. This is one of the criteria the group medical health insurance company will look at before offering a rate. They’ll wish to see new, younger employees circulating through the business by using an ongoing basis.
